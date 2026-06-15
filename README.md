@@ -13,9 +13,9 @@
 - EJS
 
 ## Installation
-1. **Prerequisites**: Ensure you have Node.js installed on your system
-2. **Clone or download** the project to your local machine
-3. **Install dependencies**:
+1.  Ensure you have Node.js installed on your system
+2. Clone or download the project to your local machine
+3. Install dependencies:
 
    ```bash
    npm install
