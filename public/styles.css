@@ -1,0 +1,156 @@
+body{
+  background-color: #EEEEEE;
+}
+
+.my-navbar{
+    background-color: #1F6F5F;
+    padding: 0px 80px 0px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.my-navbar-logo {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.my-navbar-links {
+  list-style: none;   
+  margin: 38px 0px 38px 0px;
+  padding-top: 0;
+  display: flex;      
+  gap: 1rem; 
+  font-size: 50px;         
+}
+
+.my-navbar-links li a {
+  text-decoration: none; 
+  color: white;          
+  font-size: 25px; 
+  font-weight: 500;
+
+}
+
+.my-navbar-links li a:hover {
+  color: #f1f1f1;      
+}
+
+.no-post {
+  font-size: 10vh;
+  color: #2FA084;               
+  text-align: center;
+  padding: 20vh 0 20vh 0;
+  font-weight: bold;
+}
+
+#create{
+  margin-top: 0;
+  padding: 3vh 3vh 3vh 3vh;
+  color: #1B1B3A;
+  background-color: #2FA084;
+}
+.heading{
+  background-color: #2FA084;
+  color: white;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 20px 0px 20px 0px;
+  text-align: center;
+}
+.posts{
+  border-top: 1px solid #112E81;
+  border-right: 1px solid #112E81;
+  border-left: 5px solid #112E81;
+  border-bottom: 5px solid #112E81;
+  background-color: #6FCF97;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+}
+.posts h2{
+  margin-top: 0;
+  margin-bottom: 0;
+  color: #1B1B3A;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.posts p{
+  color: #2D3748;
+  font-size: 1.05rem;
+  line-height: 2;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+.posts .auth{
+  color: #7C2D12;
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 700;
+  display: block;
+  text-align: right;
+  margin-top: 10px;
+}
+
+.posts:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+form {
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+form label {
+  display: block;
+  margin-bottom: 6px;
+  color: #112E81;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+form input:focus,form textarea:focus {
+  outline: none;
+  border-color: #4647AE;
+  box-shadow: 0 0 8px rgba(70, 71, 174, 0.2);
+}
+
+form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+form button {
+  background-color: #112E81;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0D2360;
+  transform: translateY(-2px);
+}
+

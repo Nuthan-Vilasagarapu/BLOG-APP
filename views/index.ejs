@@ -1,0 +1,13 @@
+<%- include("partials/header.ejs") %>
+<% if (posts.length === 0) { %>
+    <p class="no-post">No posts yet. Be the first to publish!</p>
+  <% } else { %>
+    <h1 class="heading">POSTS</h1>
+    <% posts.forEach(post => { %>      
+      <div class="posts">
+        <h2><%= post.title %></h2>
+        <p><%= post.content %></p>
+        <small class="auth">By <%= post.author %></small>
+      </div>
+    <% }) %>
+  <% } %>
